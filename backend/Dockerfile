@@ -11,7 +11,7 @@ COPY src src
 RUN mvn -B -ntp -DskipTests package
 
 # --- Etapa 2: só o JRE e o jar (as migrations do Flyway vão dentro dele) ---
-FROM eclipse-temurin:17-jre-alpine@sha256:c4a33e6ddb738fe4be0a28a613ea0940cec42d25d7263c3e2238c43354cb19b0
+FROM eclipse-temurin:17-jre-alpine@sha256:2b4113ae80e31f103b284dd3bc3e008add670cf8555417b5b289fa1128f2f0a3
 WORKDIR /app
 RUN addgroup -S chegaai && adduser -S chegaai -G chegaai
 COPY --from=build /app/target/chegaai-backend-*.jar app.jar
