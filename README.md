@@ -99,7 +99,7 @@ Configuração de proxies confiáveis e limitações durante rollout estão em [
 
 | Camada | Tecnologias |
 |---|---|
-| Back-end | Java 17, Spring Boot 4.1, Spring Security (JWT, BCrypt), Spring Data JPA / Hibernate, Flyway, springdoc-openapi |
+| Back-end | Java 17, Spring Boot 4.2, Spring Security (JWT, BCrypt), Spring Data JPA / Hibernate, Flyway, springdoc-openapi |
 | Front-end | React 19, Next.js 16 (App Router) |
 | Banco de dados | PostgreSQL 15 (GraphDB opcional para recomendações em SPARQL) |
 | Testes | JUnit 5, Mockito, Testcontainers, Playwright, k6 |
