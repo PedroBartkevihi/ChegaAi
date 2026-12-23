@@ -11,7 +11,7 @@ node "Render\n(site estático)" as Render {
 }
 node "Google Cloud Run\nsouthamerica-east1" as CloudRun {
   node "Contêiner\n(JRE 17, 512 MiB, 0–1 instância)" as Conteiner {
-    artifact "chegaai-backend.jar\n(Spring Boot 4.1)" as Api
+    artifact "chegaai-backend.jar\n(Spring Boot 4.2)" as Api
   }
 }
 database "Neon\nPostgreSQL (aws-sa-east-1)" as Neon
